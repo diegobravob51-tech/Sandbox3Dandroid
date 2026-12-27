@@ -4,14 +4,21 @@ plugins {
 }
 
 android {
-    namespace = "com.sandbox3d.android"
+    namespace = "com.example.sandbox3d"
+
     compileSdk = 35
 
     defaultConfig {
-        applicationId = "com.sandbox3d.android"
-        minSdk = 23
-        targetSdk = 35
-        versionCode = 1
-        versionName = "1.0"
+        // Tu configuración actual
+    }
+
+    // PEGA ESTO DENTRO DE ANDROID
+    compileOptions {
+        sourceCompatibility = JavaVersion.VERSION_17
+        targetCompatibility = JavaVersion.VERSION_17
+    }
+
+    kotlinOptions {
+        jvmTarget = "17"
     }
 }
